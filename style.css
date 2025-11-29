@@ -1,4 +1,4 @@
-
+/* 
 * {
     margin: 0;
     padding: 0;
@@ -123,4 +123,218 @@ header {
 }
 .bottom-nav i.active {
     opacity: 1;
+} */
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    width: 100%;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #222;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+    padding: 15px;
+    margin-bottom: 70px;
+}
+
+/* PROFILE */
+.profile-section {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 18px;
+}
+
+.avatar {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    object-fit: cover;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.stats strong {
+    display: block;
+    font-size: 18px;
+}
+
+.stats span {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* BIO */
+.bio {
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.bio h2 {
+    font-size: 16px;
+}
+
+.bio .tag {
+    color: violet;
+}
+
+/* BUTTONS */
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.actions button {
+    flex: 1;
+    padding: 7px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* HIGHLIGHTS */
+.highlights {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.highlight {
+    text-align: center;
+    font-size: 12px;
+}
+
+.highlight img,
+.highlight .add-story {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+}
+
+/* POSTS GRID */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    margin-top: 20px;
+}
+
+.posts-grid img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background: #000;
+    border-top: 1px solid #222;
+    padding: 12px 0;
+    font-size: 24px;
+}
+
+.bottom-nav i {
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.bottom-nav i.active {
+    opacity: 1;
+}
+
+/* ✅ MEDIA QUERY FOR VERY SMALL MOBILE SCREENS */
+@media (max-width: 400px) {
+    .avatar {
+        width: 70px;
+        height: 70px;
+    }
+    .stats strong {
+        font-size: 15px;
+    }
+    header {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
+/* ✅ MEDIA QUERY FOR MOBILE SCREENS */
+@media (max-width: 600px) {
+    .profile-section {
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+    }
+    .stats strong {
+        font-size: 17px;
+    }
+    .stats span {
+        font-size: 11px;
+    }
+}
+
+/* ✅ MEDIA QUERY FOR TABLET / LARGE MOBILES */
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        padding: 20px 40px;
+    }
+    header {
+        padding: 18px 40px;
+    }
+}
+
+/* ✅ MEDIA QUERY FOR DESKTOP SCREENS */
+@media (min-width: 901px) {
+    body {
+        max-width: 420px;
+        margin: auto;
+        border: 1px solid #222;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-top: 30px;
+    }
+    .container {
+        padding: 18px;
+    }
 }
